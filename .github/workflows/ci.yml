@@ -1,0 +1,20 @@
+name: Verilog CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  lint-verilog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Icarus Verilog
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends iverilog
+
+      - name: Syntax & elaboration check (iverilog)
+        run: iverilog -g2012 -Wall -o /tmp/risc_to.vvp ArchElab_RISC-TO.v
