@@ -84,18 +84,18 @@ module instruction_memory(instruction, PC, reset);
   output [31:0] instruction;
   input reset;
   input [7:0] PC;
-undefinedendmodule
+endmodule
 
 module half_adder(Carry, Sum, A, B);
   output Carry,  Sum;
   input A, B;
-undefinedendmodule
+endmodule
 
 
 module full_adder(Sum, CarryOut, CarryIn, a, b);
   output Sum,  CarryOut;
   input CarryIn, a, b;
-undefinedendmodule
+endmodule
 
 
 
@@ -103,7 +103,7 @@ module ALU_1bit_v0(Result, CarryOut, a, b, CarryIn, Operation);
   output Result,  CarryOut;
   input a, b, CarryIn;
   input [1:0] Operation;
-undefinedendmodule
+endmodule
 
 
 
@@ -111,7 +111,7 @@ module ALU_1bit_v1(Result, CarryOut, a, b, CarryIn, Operation, Less, Ainvert, Bi
   output Result,  CarryOut;
   input a, b, CarryIn, Less, Ainvert, Binvert;
   input [1:0] Operation;
-undefinedendmodule
+endmodule
 
 
 
@@ -119,7 +119,7 @@ module ALU_1bit_v2(Result, Set, Overflow, a, b, CarryIn, Operation, Less, Ainver
   output Result,  Set,  Overflow;
   input a, b, CarryIn, Less, Ainvert, Binvert;
   input [1:0] Operation;
-undefinedendmodule
+endmodule
 
 
 
@@ -129,25 +129,25 @@ module ALU_4bit(Overflow, Result, Zero, ALU_operation, b, a);
   output Overflow,  Zero;
   output [3:0] Result;
   input [3:0] ALU_operation, b, a;
-undefinedendmodule
+endmodule
 
 module latch_SR(NQ, Q, S, R);
   output NQ,  Q;
   input S, R;
-undefinedendmodule
+endmodule
 
 
 module latch_D(NQ, Q, D, C);
   output NQ,  Q;
   input D, C;
-undefinedendmodule
+endmodule
 
 
 
 module flipflop_D_rising(NQ, Q, C, D, reset, inp_3);
   output NQ,  Q;
   input C, D, reset, inp_3;
-undefinedendmodule
+endmodule
 
 
 
@@ -156,7 +156,7 @@ module \8bit-register (out, in, enable, clock, reset);
   output [7:0] out;
   input enable, clock, reset;
   input [7:0] in;
-undefinedendmodule
+endmodule
 
 
 
@@ -167,27 +167,27 @@ module \8x8_register_file (rs2_data, rs1_data, rs1, rs2, clock, RegWrite, rd, rd
   input clock, RegWrite, reset;
   input [4:0] rs1, rs2, rd;
   input [7:0] rd_data;
-undefinedendmodule
+endmodule
 
 module \r-type (\R-type , codop);
   output \R-type ;
   input [6:0] codop;
-undefinedendmodule
+endmodule
 
 module load(load, codop);
   output load;
   input [6:0] codop;
-undefinedendmodule
+endmodule
 
 module store(store, codop);
   output store;
   input [6:0] codop;
-undefinedendmodule
+endmodule
 
 module branch(branch, codop);
   output branch;
   input [6:0] codop;
-undefinedendmodule
+endmodule
 
 
 
@@ -197,7 +197,7 @@ module control_unit(Branch, ALUOp, ALUSrc, MemtoReg, RegWrite, MemRead, MemWrite
   output Branch,  ALUSrc,  MemtoReg,  RegWrite,  MemRead,  MemWrite;
   output [1:0] ALUOp;
   input [6:0] instruction;
-undefinedendmodule
+endmodule
 
 
 
@@ -208,13 +208,13 @@ module ALU_8bit(Overflow, Result, Zero, ALU_operation, b, a);
   output [7:0] Result;
   input [3:0] ALU_operation;
   input [7:0] b, a;
-undefinedendmodule
+endmodule
 
 module ALU_control(operation, ALUOp, instruction);
   output [3:0] operation;
   input [1:0] ALUOp;
   input [31:0] instruction;
-undefinedendmodule
+endmodule
 
 
 
@@ -222,7 +222,7 @@ undefinedendmodule
 module imm_gen(immediate, instruction);
   output [7:0] immediate;
   input [31:0] instruction;
-undefinedendmodule
+endmodule
 
 
 
@@ -244,11 +244,11 @@ undefinedendmodule
 
 module \RISC-TO (clk_0, reset, power);
   input reset, power, clk_0;
-undefinedendmodule
+endmodule
 
 
 
 module flipflop_D_falling(Q, NQ, C, D);
   output Q,  NQ;
   input D, C;
-undefinedendmodule
+endmodule
