@@ -1,4 +1,16 @@
-RISC-TO Architecture Processor
+# RISC-TO Architecture Processor
+
+<p align="left">
+  <a href="https://github.com/antofallea/RISC-TO-Architecture-Processor/actions/workflows/ci.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/antofallea/RISC-TO-Architecture-Processor/ci.yml?style=for-the-badge&label=Verilog_CI&logo=githubactions" alt="Verilog CI" />
+  </a>
+  <img src="https://img.shields.io/badge/HDL-Verilog-00a82d?style=for-the-badge" alt="Verilog HDL" />
+  <a href="https://github.com/antofallea/RISC-TO-Architecture-Processor/releases">
+    <img src="https://img.shields.io/github/v/release/antofallea/RISC-TO-Architecture-Processor?style=for-the-badge&color=0ea5e9" alt="Release" />
+  </a>
+  <img src="https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge" alt="MIT License" />
+</p>
+
 A custom-designed Reduced Instruction Set Computer (RISC) processor architecture. This repository contains the hardware description and implementation details of a lightweight, efficient, and modular RISC CPU. The project explores core computer architecture concepts, from instruction decoding to the execution datapath.
 
 📌 Project Overview
